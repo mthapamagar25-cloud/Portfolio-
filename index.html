@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Milan Bahadur, restaurant web design</title>
+<meta name="claude:search" content="A one-page web design portfolio for a freelance designer who builds websites for independent restaurants. It shows a case study of a steak and seafood restaurant site with booking, branding, gallery and seasonal theme screenshots, plus an earlier restaurant site and a list of services. Dark charcoal and saffron, with laptop and phone mock-ups, like a designer's showreel or case-study page.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident, warm, plain-spoken; a young freelancer showing real client work.
+   IDEA: the pass of a restaurant kitchen, where finished plates go out under a warm lamp: each project "served" under light.
+   PICTURE: the live 4W site in a laptop with the phone layout leaning on it, lit from above on charcoal.
+   COLOUR and TYPE: charcoal #151515 ground, saffron #f2b134 accent, warm white text; light sections in white. DM Serif Display + Inter.
+   LAYOUT: hero with mock-up, 4W case study with captioned shots, Bella Vista card, services list, contact band. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#17181b,#f1eee8);--mut:light-dark(#5d6068,#a9a59d);--line:light-dark(#e6e3dd,#2a2a2a);--card:light-dark(#f6f4f0,#1b1b1b);--sf:#f2b134;--dk:#151515}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(36px,5.4vw,58px)}h2{font-size:clamp(30px,3.6vw,44px)}h3{font-size:22px}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+img{max-width:100%;height:auto}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.w{max-width:1240px;margin:0 auto}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+/* nav */
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--dk) 92%,transparent);backdrop-filter:blur(8px);color:#f1eee8;border-bottom:1px solid #262626}
+.nav .w{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.brand{font-family:"DM Serif Display",serif;font-size:22px;text-decoration:none}
+.brand b{color:var(--sf);font-weight:400}
+.nav nav{display:flex;gap:6px;flex-wrap:wrap}
+.nav nav a{text-decoration:none;font-size:15px;padding:10px 12px;border-radius:8px;color:#d9d5cd}
+.nav nav a:hover{background:#242424;color:#fff}
+/* hero */
+.hero{background:radial-gradient(ellipse 60% 70% at 72% 18%,#3a2c12 0%,var(--dk) 62%);color:#f1eee8}
+.hero .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,4vw,56px);align-items:center}
+.hero p{color:#cfcac0;font-size:17px}
+.hero h1 em{font-style:normal;color:var(--sf)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;font-size:15px}
+.btn.p{background:var(--sf);color:#1a1405}.btn.p:hover{background:#ffc552}
+.btn.g{border:1px solid #4a4a4a;color:#f1eee8}.btn.g:hover{border-color:var(--sf)}
+.btn:focus-visible,.nav a:focus-visible{outline:3px solid var(--sf);outline-offset:3px}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:32px;padding-top:20px;border-top:1px solid #2c2c2c;font-size:14px;color:#a9a59d}
+.facts b{display:block;color:#f1eee8;font-size:20px;font-family:"DM Serif Display",serif;font-weight:400}
+/* devices */
+.dev{position:relative;padding-bottom:6%;padding-right:8%}
+.lap{background:#0b0b0b;border:1px solid #333;border-radius:14px 14px 4px 4px;padding:2.2% 2.2% 2.6%;box-shadow:0 30px 80px -20px #000,0 0 0 1px #000 inset}
+.lap img{display:block;width:100%;border-radius:4px}
+.lap::after{content:"";display:block;height:14px;margin:0 -8% -26px;background:linear-gradient(#3b3b3b,#1d1d1d);border-radius:0 0 14px 14px;transform:translateY(12px)}
+.ph{position:absolute;right:0;bottom:0;width:24%;background:#0b0b0b;border:1px solid #3a3a3a;border-radius:22px;padding:5px;box-shadow:-18px 24px 50px -10px #000}
+.ph img{display:block;width:100%;border-radius:17px}
+.lamp{position:absolute;left:10%;right:18%;top:-14%;height:40%;background:radial-gradient(ellipse at 50% 0,#f2b13433,transparent 70%);pointer-events:none}
+/* sections */
+.kick{font-size:14px;color:var(--mut);margin-bottom:10px;font-weight:500}
+.case{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:start}
+.meta{list-style:none;padding:0;margin:20px 0 0;border-top:1px solid var(--line)}
+.meta li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.meta span{color:var(--mut)}.meta strong{font-weight:500;text-align:right}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.tags span{font-size:13px;padding:5px 11px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+.shots{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.shot{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.shot .im{background:#1a1a1a;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.shot img{display:block;width:100%;height:100%;object-fit:cover}
+.shot figcaption{padding:14px 16px 16px;font-size:14px;color:var(--mut)}
+.shot figcaption b{display:block;color:var(--ink);font-size:16px;font-weight:600;margin-bottom:2px}
+.s3{grid-column:span 3}.s4{grid-column:span 4}.s2{grid-column:span 2}.s6{grid-column:span 6}
+.s4 .im{aspect-ratio:16/10}.s2 .im{aspect-ratio:auto;height:100%}.s3 .im{aspect-ratio:16/9}
+.s2 .im img{object-fit:contain;max-height:360px;width:auto;padding:12px}
+.live{margin-top:24px}
+.alt{background:var(--card)}
+.bv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.bvart{aspect-ratio:4/3;border-radius:16px;background:linear-gradient(160deg,#7b1e1e,#3b0d0d);color:#f6e7cf;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px;box-shadow:0 20px 50px -24px #0008}
+.bvart h3{font-size:clamp(34px,5vw,54px)}
+.bvart small{letter-spacing:.02em;opacity:.85;margin-top:8px;font-size:15px}
+.bvart i{display:block;width:60px;height:1px;background:#f6e7cf88;margin:16px auto}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--line);margin-top:28px}
+.svc div{padding:22px 22px 22px 0;border-bottom:1px solid var(--line)}
+.svc div:not(:nth-child(3n+1)){padding-left:22px;border-left:1px solid var(--line)}
+.svc h3{margin-bottom:6px}.svc p{color:var(--mut);font-size:15px;margin:0}
+.contact{background:var(--dk);color:#f1eee8;text-align:center}
+.contact p{margin:12px auto 0;color:#cfcac0}
+.contact .cta{justify-content:center}
+.note{font-size:13px;color:#8d897f;margin-top:18px}
+footer{background:#0e0e0e;color:#8d897f;font-size:13px;text-align:center;padding:18px}
+@media(max-width:900px){.hero .w,.case,.bv{grid-template-columns:minmax(0,1fr)}.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.svc div,.svc div:not(:nth-child(3n+1)){padding:20px 16px 20px 0;border-left:0}.svc div:nth-child(2n){padding-left:16px;border-left:1px solid var(--line)}}
+@media(max-width:600px){.shots{grid-template-columns:minmax(0,1fr)}.s2,.s3,.s4,.s6{grid-column:auto}.s2 .im img{max-height:420px}.svc{grid-template-columns:minmax(0,1fr)}.svc div,.svc div:nth-child(2n){padding:18px 0;border-left:0}.nav nav a{padding:10px 8px}.facts{gap:20px}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="w">
+  <a class="brand" href="#top">Milan Bahadur<b>.</b></a>
+  <nav><a href="#work">Work</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<section class="band hero" id="top"><div class="w">
+  <div>
+    <div class="kick" style="color:#a9a59d">Freelance restaurant web designer</div>
+    <h1>Websites that fill <em>restaurant tables</em></h1>
+    <p style="margin-top:18px">I'm Milan Bahadur, a student designer and developer. I build custom websites for independent restaurants, with online table booking, branding, menus and photo galleries that work just as well on a phone.</p>
+    <div class="cta"><a class="btn p" href="#work">See my work</a><a class="btn g" href="https://4wrestaurant.co.uk">Visit a live site</a></div>
+    <div class="facts"><div><b>2</b>restaurant clients</div><div><b>South London</b>Croydon and Lewisham</div><div><b>End to end</b>design, build, launch</div></div>
+  </div>
+  <div class="dev">
+    <div class="lamp"></div>
+    <div class="lap"><img src="img/hero-desk.jpg" alt="4W restaurant website home page on a laptop, showing the dining room photo and a Book a Table button" width="1440" height="900"></div>
+    <div class="ph"><img src="img/hero-mob.jpg" alt="The same 4W home page on a phone" width="560" height="1212"></div>
+  </div>
+</div></section>
+
+<section class="band" id="work"><div class="w">
+  <div class="case">
+    <div>
+      <div class="kick">Case study</div>
+      <h2>4W Steak &amp; Seafood</h2>
+      <p style="margin-top:16px">A steak and seafood restaurant and cocktail lounge on Selsdon Road, South Croydon. I designed and built the whole site from scratch: a dark, warm look to match the room, real interior photography, and a simple booking flow built into the site.</p>
+      <ul class="meta">
+        <li><span>Location</span><strong>South Croydon</strong></li>
+        <li><span>Role</span><strong>Design, build, branding</strong></li>
+        <li><span>Year</span><strong>2026</strong></li>
+        <li><span>Live at</span><strong><a href="https://4wrestaurant.co.uk">4wrestaurant.co.uk</a></strong></li>
+      </ul>
+      <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Google Apps Script</span><span>GitHub Pages</span><span>Local SEO</span></div>
+    </div>
+    <div class="shots">
+      <figure class="shot s4"><div class="im"><img src="img/booking.jpg" alt="Make a reservation screen with booking type, date and guests" loading="lazy"></div><figcaption><b>Online table booking</b>Three steps: booking type and guests, arrival time, then details. Large groups go to the team to confirm.</figcaption></figure>
+      <figure class="shot s2"><div class="im"><img src="img/gallery-mob.jpg" alt="Inside 4W photo gallery on a phone" loading="lazy"></div><figcaption><b>Mobile first</b>Swipeable gallery and a quick-book panel on phones.</figcaption></figure>
+      <figure class="shot s3"><div class="im"><img src="img/brand.jpg" alt="4W copper logo with Steak Restaurant lockup and icons" loading="lazy"></div><figcaption><b>Logo and brand</b>Cleaned up the owner's copper logo, made a horizontal lockup and favicons.</figcaption></figure>
+      <figure class="shot s3"><div class="im"><img src="img/christmas.jpg" alt="Christmas version of the site with lights and baubles" loading="lazy"></div><figcaption><b>Seasonal theme</b>A Christmas look with lights and a festive booking button, removable in one step.</figcaption></figure>
+      <figure class="shot s3"><div class="im"><img src="img/review.jpg" alt="Share your 4W moment section with a Google review QR code" loading="lazy"></div><figcaption><b>Google reviews</b>A review section with a scannable QR code to grow the restaurant's rating.</figcaption></figure>
+      <figure class="shot s3"><div class="im"><img src="img/bar.jpg" alt="4W cocktail bar interior" loading="lazy"></div><figcaption><b>Real photography and menus</b>Interior photos throughout, and à la carte, steak and seafood menus typed up from the printed ones.</figcaption></figure>
+    </div>
+  </div>
+</div></section>
+
+<section class="band alt"><div class="w bv">
+  <div class="bvart"><h3>Bella Vista</h3><i></i><small>Restaurant · Lewisham</small></div>
+  <div>
+    <div class="kick">First client</div>
+    <h2>Bella Vista, Lewisham</h2>
+    <p style="margin-top:16px">My first restaurant website, and where I set up the way I work: a custom-built site with a table booking system, hosted on GoDaddy and deployed straight from GitHub, so every update goes live safely.</p>
+    <div class="tags"><span>Custom website</span><span>Table booking</span><span>GoDaddy hosting</span><span>GitHub deploys</span></div>
+  </div>
+</div></section>
+
+<section class="band" id="services"><div class="w">
+  <div class="kick">What I can build for you</div>
+  <h2>Everything a restaurant needs online</h2>
+  <div class="svc">
+    <div><h3>Custom websites</h3><p>Hand-built, fast pages that look like your restaurant, not a template.</p></div>
+    <div><h3>Table booking</h3><p>A simple booking flow on your own site, with confirmation emails.</p></div>
+    <div><h3>Logo and branding</h3><p>Logos, colours and favicons that work on screen and in print.</p></div>
+    <div><h3>Menus and galleries</h3><p>Easy-to-read menus and photo galleries that make people hungry.</p></div>
+    <div><h3>Google and local SEO</h3><p>Search listing details, structured data and review QR codes.</p></div>
+    <div><h3>Seasonal updates</h3><p>Christmas themes, new menus and offers, kept up to date.</p></div>
+  </div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="w">
+  <h2>Got a restaurant that needs a website?</h2>
+  <p>I'm taking on new projects. Send me a message and tell me about your place.</p>
+  <div class="cta"><a class="btn p" href="https://www.linkedin.com/">Message me on LinkedIn</a><a class="btn g" href="https://4wrestaurant.co.uk">See 4W live</a></div>
+</div></section>
+<footer>© 2026 Milan Bahadur · Restaurant web design</footer>
+</body>
+</html>
