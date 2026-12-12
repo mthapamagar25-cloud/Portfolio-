@@ -12,7 +12,7 @@
    IDEA: the pass of a restaurant kitchen, where finished plates go out under a warm lamp: each project "served" under light.
    PICTURE: the live 4W site in a laptop with the phone layout leaning on it, lit from above on charcoal.
    COLOUR and TYPE: charcoal #151515 ground, saffron #f2b134 accent, warm white text; light sections in white. DM Serif Display + Inter.
-   LAYOUT: hero with mock-up, 4W case study with captioned shots, Bella Vista card, services list, contact band. */
+   LAYOUT: hero with mock-up, 4W case study, Dimitra Andreadou case study, Bella Vista card, services list, contact band. */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#17181b,#f1eee8);--mut:light-dark(#5d6068,#a9a59d);--line:light-dark(#e6e3dd,#2a2a2a);--card:light-dark(#f6f4f0,#1b1b1b);--sf:#f2b134;--dk:#151515}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -70,6 +70,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 .shot figcaption b{display:block;color:var(--ink);font-size:16px;font-weight:600;margin-bottom:2px}
 .s3{grid-column:span 3}.s4{grid-column:span 4}.s2{grid-column:span 2}.s6{grid-column:span 6}
 .s4 .im{aspect-ratio:16/10}.s2 .im{aspect-ratio:auto;height:100%}.s3 .im{aspect-ratio:16/9}
+.top img{object-position:top}
 .s2 .im img{object-fit:contain;max-height:360px;width:auto;padding:12px}
 .live{margin-top:24px}
 .alt{background:var(--card)}
@@ -103,7 +104,7 @@ footer{background:#0e0e0e;color:#8d897f;font-size:13px;text-align:center;padding
     <h1>Websites that fill <em>restaurant tables</em></h1>
     <p style="margin-top:18px">I'm Milan Bahadur, a student designer and developer. I build custom websites for independent restaurants, with online table booking, branding, menus and photo galleries that work just as well on a phone.</p>
     <div class="cta"><a class="btn p" href="#work">See my work</a><a class="btn g" href="https://4wrestaurant.co.uk">Visit a live site</a></div>
-    <div class="facts"><div><b>2</b>restaurant clients</div><div><b>South London</b>Croydon and Lewisham</div><div><b>End to end</b>design, build, launch</div></div>
+    <div class="facts"><div><b>3</b>client websites</div><div><b>London &amp; Zurich</b>Croydon, Lewisham, Oerlikon</div><div><b>End to end</b>design, build, launch</div></div>
   </div>
   <div class="dev">
     <div class="lamp"></div>
@@ -137,7 +138,30 @@ footer{background:#0e0e0e;color:#8d897f;font-size:13px;text-align:center;padding
   </div>
 </div></section>
 
-<section class="band alt"><div class="w bv">
+<section class="band alt" id="dimitra"><div class="w">
+  <div class="case">
+    <div>
+      <div class="kick">Case study</div>
+      <h2>Dimitra Andreadou, Paediatric Physiotherapy</h2>
+      <p style="margin-top:16px">A website for a children's physiotherapist in Zurich-Oerlikon who works with babies, children and teenagers. I designed and built a calm, warm site that works fully in German and English, explains when therapy can help, and makes it easy for parents to get in touch.</p>
+      <ul class="meta">
+        <li><span>Location</span><strong>Zurich, Switzerland</strong></li>
+        <li><span>Role</span><strong>Design and build</strong></li>
+        <li><span>Year</span><strong>2026</strong></li>
+        <li><span>Live at</span><strong><a href="https://dimitraandreadou.ch">dimitraandreadou.ch</a></strong></li>
+      </ul>
+      <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>German / English</span><span>Formspree</span><span>GitHub Pages</span></div>
+    </div>
+    <div class="shots">
+      <figure class="shot s3 top"><div class="im"><img src="img/da-hero-desk.jpg" alt="Dimitra Andreadou home page with the headline Working together for your child's development" loading="lazy"></div><figcaption><b>Calm, trustworthy look</b>Soft colours and serif headings made for worried parents, with a one-tap appointment button.</figcaption></figure>
+      <figure class="shot s3 top"><div class="im"><img src="img/da-treat.jpg" alt="Tabs for babies, motor development, orthopaedic, neurological and respiratory topics" loading="lazy"></div><figcaption><b>When therapy can help</b>Five areas in tabs, so parents find their child's topic quickly.</figcaption></figure>
+      <figure class="shot s3 top"><div class="im"><img src="img/da-milestones.jpg" alt="Milestone explorer with an age picker from 1 month to 5 years" loading="lazy"></div><figcaption><b>Milestone guide</b>An interactive guide through 19 age stages, from birth to preschool.</figcaption></figure>
+      <figure class="shot s3 top"><div class="im"><img src="img/da-process.jpg" alt="Four step process from first contact to ongoing therapy" loading="lazy"></div><figcaption><b>Bilingual from top to bottom</b>One-click German and English, a clear 4-step process, FAQ and a contact form.</figcaption></figure>
+    </div>
+  </div>
+</div></section>
+
+<section class="band"><div class="w bv">
   <div class="bvart"><h3>Bella Vista</h3><i></i><small>Restaurant · Lewisham</small></div>
   <div>
     <div class="kick">First client</div>
